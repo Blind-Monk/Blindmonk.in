@@ -43,7 +43,8 @@ import { SeoService } from '../../core/services/seo.service';
               </div>
               <div>
                 <span class="text-xs uppercase text-slate-400 block font-semibold">Email</span>
-                <span class="text-slate-200 font-medium">contact&#64;blindmonk.in</span>
+                <a href="mailto:contact@blindmonk.in" class="text-slate-200 font-medium hover:text-amber-400 transition">contact&#64;blindmonk.in</a>
+                <a href="mailto:support@blindmonk.in" class="text-slate-200 font-medium hover:text-amber-400 transition block mt-1">support&#64;blindmonk.in</a>
               </div>
             </div>
 
@@ -120,7 +121,8 @@ import { SeoService } from '../../core/services/seo.service';
                   <option value="Hardware / Silicon R&D">Hardware / Silicon R&D</option>
                   <option value="Cloud Hosting & Infrastructure">Cloud Hosting & Infrastructure</option>
                   <option value="Cybersecurity & Training">Cybersecurity & Training</option>
-                  <option value="WiseWords / Minrok / Wisdom">WiseWords / Minrok / Wisdom Products</option>
+                  <option value="Live Products">JobHunter / Project Woof / Minimi Products</option>
+                  <option value="Hiring & Talent">Hiring & Custom Interview Services</option>
                   <option value="Media & Becoming Wolf">Media & Becoming Wolf Series</option>
                   <option value="General Inquiry">General Inquiry</option>
                 </select>

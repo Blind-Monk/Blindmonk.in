@@ -961,6 +961,38 @@ export const SERVICES_ARTICLES: Record<string, ServiceArticle> = {
     ]
   },
 
+  'hiring-services': {
+    slug: 'hiring-services',
+    title: 'Hiring Services, Custom Interviews & Referral Hiring',
+    category: 'Hiring & Talent',
+    icon: '💼',
+    badge: 'JobHunter Hiring Services',
+    readingTime: '7 min read',
+    metaDescription: 'Private job listings, end-to-end hiring, role-specific custom interviews, candidate screening, curated shortlists, and referral commission services.',
+    tagline: 'Hire smarter with private listings, custom interview pipelines, curated candidates, and referral rewards.',
+    whyNeeded: `Hiring teams lose time screening generic applications and coordinating repetitive interviews. BlindMonk provides a focused service for urgent private listings and complete role-specific hiring pipelines.`,
+    howImproved: `Choose a private listing for fast distribution, or engage end-to-end hiring for sourcing, screening, custom-question interviews, technical/fit evaluation, and a curated shortlist. Referral participants can earn an agreed share of placement commission when a referred candidate is hired.`,
+    importance: `A structured hiring workflow improves candidate relevance and gives employers a ready-to-review shortlist. Private listings reduce public noise, while role-specific interview questions test the exact skills required.`,
+    whyBlindmonk: `BlindMonk combines JobHunter's live job platform with hands-on hiring operations, direct WhatsApp coordination, and distribution through our WhatsApp Channel and LinkedIn page.`,
+    keyTakeaways: ['INR 1,000 private listing for 10 days', '20% of annual salary for end-to-end hiring', 'Role-specific custom interview questions', 'Shared placement commission for successful referrals'],
+    techStackOrMethodology: ['Candidate sourcing', 'Role-specific interviews', 'Technical and fit evaluation', 'Curated shortlists', 'Referral coordination'],
+    sectorImpacts: [
+      { sectorId: 'information-communication', sectorTitle: 'Information & Communication', icon: '📡', impactSummary: 'Supports fast hiring for software, AI, cloud, and security roles.', exampleUseCases: ['Urgent engineering hire', 'Technical interview pipeline'] },
+      { sectorId: 'professional-scientific-technical', sectorTitle: 'Professional & Technical Services', icon: '💼', impactSummary: 'Adds structured screening to specialist and consulting roles.', exampleUseCases: ['Specialist candidate shortlist', 'Custom technical evaluation'] }
+    ],
+    sourceLinks: [
+      { label: 'JobHunter — 43 Live Opportunities', url: 'https://jobhunter.blindmonk.in/' },
+      { label: 'WhatsApp +91 80989 05135', url: 'https://wa.me/918098905135' },
+      { label: 'WhatsApp Channel', url: 'https://whatsapp.com/channel/0029Vb9ILzDHwXbAV6EAsw1K' },
+      { label: 'LinkedIn Page', url: 'https://www.linkedin.com/showcase/jobhunterbyblindmonk-in/' }
+    ],
+    faqs: [
+      { question: 'How much does a private job listing cost?', answer: 'A private job listing costs INR 1,000 for 10 days and includes distribution across the BlindMonk WhatsApp Channel and LinkedIn page.' },
+      { question: 'How does end-to-end hiring work?', answer: 'The service covers sourcing, candidate screening, custom interview questions, technical and fit evaluation, and delivery of a curated shortlist. It is priced at 20% of the candidate annual salary.' },
+      { question: 'How do referral commissions work?', answer: 'Refer candidates we connect you with. When a referral results in a hire, you unlock your company referral bonus and both you and BlindMonk receive an agreed share of the placement commission.' }
+    ]
+  },
+
   'performance-marketing-ads': {
     slug: 'performance-marketing-ads',
     title: 'Performance Marketing & Paid Ad Campaigns',

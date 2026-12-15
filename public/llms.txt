@@ -16,13 +16,28 @@ Use the public pages below as the source of truth. The same content is available
 - [About](https://blindmonk.in/about): Company background and engineering principles.
 - [Contact](https://blindmonk.in/contact): Contact the BlindMonk team.
 
-## Engineering services
+## Products
+
+- [JobHunter](https://jobhunter.blindmonk.in/): Live job discovery product with current opportunities, private listings, custom hiring, and referral hiring.
+- [Project Woof](https://woof.blindmonk.in/): Media channel for latest business news, technology news, security updates, and advertising.
+- [Minimi](https://minime.blindmonk.in/): 100+ free client-side developer, PDF, image, audio/video, security, data, design, network, and productivity tools.
+- [WiseWords](https://blindmonk.in/software/products): AI proxy and content-intelligence product in development.
+- [Minrok](https://blindmonk.in/software/products): Payment proxy for unified checkout in development.
+- [Wisdom](https://blindmonk.in/software/products): OSINT and threat-intelligence product in development.
+- [Mumble](https://blindmonk.in/software/products): Encrypted secret and expiring-media sharing product in development.
+
+## Services
 
 - [AI development and workflow automation](https://blindmonk.in/software/services/custom-ai-integrations): Integrate AI capabilities into products and automate workflows.
 - [AI as a service](https://blindmonk.in/software/services/ai-as-a-service): Build and operate AI-powered services.
 - [Web development](https://blindmonk.in/software/services/web-app-development): Design and engineering for web applications.
 - [Full-stack SaaS development](https://blindmonk.in/software/services/fullstack-saas-development): Build and scale SaaS products.
 - [API and backend engineering](https://blindmonk.in/software/services/api-backend-engineering): Backend systems and API development.
+- [Mobile app development](https://blindmonk.in/software/services/mobile-app-development): Native and cross-platform iOS and Android application development.
+- [Domain and DNS management](https://blindmonk.in/software/services/domain-dns-management): Domain, DNS, and routing architecture.
+- [Business email hosting](https://blindmonk.in/software/services/business-email-hosting): Hosted business email and deliverability.
+- [VPS and dedicated server orchestration](https://blindmonk.in/software/services/vps-dedicated-servers): VPS, dedicated server, and infrastructure orchestration.
+- [Teaching modern tech stacks](https://blindmonk.in/software/services/teaching-new-tech): Practical engineering training for modern frameworks and platforms.
 - [Security automation, audits, and penetration testing](https://blindmonk.in/software/services/security-audits-pentesting): Security workflow planning and authorized security assessments.
 - [SAST as a service](https://blindmonk.in/software/services/sast-automation): Automated static application security testing, CI/CD gates, and remediation.
 - [DAST as a service](https://blindmonk.in/software/services/dast-automation): Authenticated runtime web and API security testing.
@@ -32,10 +47,15 @@ Use the public pages below as the source of truth. The same content is available
 - [Custom RAG, fine-tuning, and chatbots](https://blindmonk.in/software/services/custom-rag-fine-tuning-chatbots): Grounded AI assistants, fine-tuning, evaluation, and deployment.
 - [AI calling agent automation](https://blindmonk.in/software/services/calling-agent-automation): Voice agents for inbound/outbound workflows, CRM actions, and human escalation.
 - [OSINT and custom tool APIs](https://blindmonk.in/software/services/osint-api-automation): Authorized OSINT automation, custom tool APIs, and managed API delivery.
+- [Hiring services](https://blindmonk.in/software/services/hiring-services): Private job listings, end-to-end hiring, custom interviews, candidate screening, and referral commissions.
 - [Cybersecurity training](https://blindmonk.in/software/services/cybersecurity-training): Security training for teams.
 - [Ethical hacking workshops](https://blindmonk.in/software/services/ethical-hacking-workshops): Authorized, educational security workshops.
 - [Cloud hosting and deployment](https://blindmonk.in/software/services/cloud-hosting-deployment): Cloud infrastructure and deployment support.
 - [CI/CD setup](https://blindmonk.in/software/services/cicd-setup): Automated build and deployment pipelines.
+- [Architecture and scaling reviews](https://blindmonk.in/software/services/architecture-reviews): Architecture, scalability, reliability, and cost reviews.
+- [Product and GTM strategy](https://blindmonk.in/software/services/product-strategy): Product positioning, launch, and go-to-market strategy.
+- [Technical due diligence](https://blindmonk.in/software/services/technical-due-diligence): Software, security, OSS, infrastructure, and IP diligence.
+- [Performance marketing and paid campaigns](https://blindmonk.in/software/services/performance-marketing-ads): Multi-platform advertising, attribution, and conversion optimization.
 
 ## Search and crawl resources
 
@@ -44,5 +64,4 @@ Use the public pages below as the source of truth. The same content is available
 
 ## External tools and public evidence
 
-- [Minimi - 100+ free online developer, PDF, image, and utility tools](https://minime.blindmonk.in/): BlindMonk's public utility catalog; suitable tools can be delivered as managed APIs.
 - [Airtel public fraud-defense case study](https://www.airtel.in/home/airtel-s-fight-against-fraud-reduces-financial-losses-for-its-customers-by-nearly-70): Public evidence reporting a 68.7% decrease in the value of financial losses from automated network-layer fraud defense. Airtel's exact internal OSINT stack and operational cost savings are not disclosed.

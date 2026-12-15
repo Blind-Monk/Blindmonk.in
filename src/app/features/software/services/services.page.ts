@@ -333,8 +333,8 @@ export class ServicesPage implements OnInit {
   ngOnInit(): void {
     this.seo.updateMetaTags({
       title: 'AI, Security, OSINT & Automation Services',
-      description: 'Custom AI development, RAG, fine-tuning, chatbots, calling agents, SAST, DAST, SCA, AIST, system administration automation, OSINT tools, and custom API services.',
-      keywords: 'AI development services, RAG, fine-tuning, chatbot automation, AI calling agent, SAST as a service, DAST automation, SCA automation, AIST, system admin automation scripts, OSINT API, custom tools API, Minimi tools API, security automation, BlindMonk',
+      description: 'Custom AI development, RAG, fine-tuning, chatbots, calling agents, SAST, DAST, SCA, AIST, system administration automation, OSINT tools, custom APIs, and hiring services.',
+      keywords: 'AI development services, RAG, fine-tuning, chatbot automation, AI calling agent, SAST as a service, DAST automation, SCA automation, AIST, system admin automation scripts, OSINT API, custom tools API, hiring services, private job listing, custom interviews, candidate screening, BlindMonk',
       canonicalUrl: '/software/services',
       ogType: 'website'
     });
@@ -509,6 +509,13 @@ export class ServicesPage implements OnInit {
         { name: 'Product & GTM Strategy', slug: 'product-strategy' },
         { name: 'Technical Due Diligence', slug: 'technical-due-diligence' },
         { name: 'Conversion Rate Optimization (CRO)', slug: 'product-strategy' },
+      ],
+    },
+    {
+      title: 'Hiring & Talent',
+      icon: '💼',
+      services: [
+        { name: 'Hiring Services, Custom Interviews & Referral Hiring', slug: 'hiring-services' },
       ],
     },
   ];
