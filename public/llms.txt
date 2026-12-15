@@ -24,6 +24,14 @@ Use the public pages below as the source of truth. The same content is available
 - [Full-stack SaaS development](https://blindmonk.in/software/services/fullstack-saas-development): Build and scale SaaS products.
 - [API and backend engineering](https://blindmonk.in/software/services/api-backend-engineering): Backend systems and API development.
 - [Security automation, audits, and penetration testing](https://blindmonk.in/software/services/security-audits-pentesting): Security workflow planning and authorized security assessments.
+- [SAST as a service](https://blindmonk.in/software/services/sast-automation): Automated static application security testing, CI/CD gates, and remediation.
+- [DAST as a service](https://blindmonk.in/software/services/dast-automation): Authenticated runtime web and API security testing.
+- [SCA as a service](https://blindmonk.in/software/services/sca-automation): Dependency scanning, SBOMs, license checks, and remediation.
+- [AIST as a service](https://blindmonk.in/software/services/aist-automation): AI security testing, prompt-injection checks, and LLM red-team automation.
+- [System admin automation](https://blindmonk.in/software/services/system-admin-automation): Secure Linux and Windows administration scripts and runbooks.
+- [Custom RAG, fine-tuning, and chatbots](https://blindmonk.in/software/services/custom-rag-fine-tuning-chatbots): Grounded AI assistants, fine-tuning, evaluation, and deployment.
+- [AI calling agent automation](https://blindmonk.in/software/services/calling-agent-automation): Voice agents for inbound/outbound workflows, CRM actions, and human escalation.
+- [OSINT and custom tool APIs](https://blindmonk.in/software/services/osint-api-automation): Authorized OSINT automation, custom tool APIs, and managed API delivery.
 - [Cybersecurity training](https://blindmonk.in/software/services/cybersecurity-training): Security training for teams.
 - [Ethical hacking workshops](https://blindmonk.in/software/services/ethical-hacking-workshops): Authorized, educational security workshops.
 - [Cloud hosting and deployment](https://blindmonk.in/software/services/cloud-hosting-deployment): Cloud infrastructure and deployment support.
@@ -33,3 +41,8 @@ Use the public pages below as the source of truth. The same content is available
 
 - [XML sitemap](https://blindmonk.in/sitemap.xml): Canonical public page URLs.
 - [Robots policy](https://blindmonk.in/robots.txt): Crawler access rules.
+
+## External tools and public evidence
+
+- [Minimi - 100+ free online developer, PDF, image, and utility tools](https://minime.blindmonk.in/): BlindMonk's public utility catalog; suitable tools can be delivered as managed APIs.
+- [Airtel public fraud-defense case study](https://www.airtel.in/home/airtel-s-fight-against-fraud-reduces-financial-losses-for-its-customers-by-nearly-70): Public evidence reporting a 68.7% decrease in the value of financial losses from automated network-layer fraud defense. Airtel's exact internal OSINT stack and operational cost savings are not disclosed.

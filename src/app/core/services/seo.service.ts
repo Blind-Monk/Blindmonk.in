@@ -23,8 +23,8 @@ export class SeoService {
   private document = inject(DOCUMENT);
 
   private readonly baseUrl = 'https://blindmonk.in';
-  private readonly defaultTitle = 'BlindMonk.in — AI Development, Web Engineering, Security Automation & Deep Tech';
-  private readonly defaultDescription = 'BlindMonk.in delivers enterprise AI development, custom web & mobile app engineering, security automation, penetration testing, cloud infrastructure, and deep-tech silicon solutions. Hire expert developers for AI automation, SaaS, and cybersecurity projects.';
+  private readonly defaultTitle = 'BlindMonk.in — AI, Security, OSINT & Automation Services';
+  private readonly defaultDescription = 'BlindMonk.in delivers custom AI, RAG, fine-tuning, chatbot and calling-agent automation, SAST, DAST, SCA, AIST, system administration automation, OSINT tools, custom APIs, web engineering, and deep-tech solutions.';
   private readonly defaultImage = 'https://blindmonk.in/assets/logos/blind-monk-logo.png';
 
   updateTitle(title?: string): void {

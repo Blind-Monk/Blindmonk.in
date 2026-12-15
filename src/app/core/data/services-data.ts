@@ -749,6 +749,218 @@ export const SERVICES_ARTICLES: Record<string, ServiceArticle> = {
     ]
   },
 
+  'sast-automation': {
+    slug: 'sast-automation',
+    title: 'SAST as a Service & Automation',
+    category: 'Security Automation',
+    icon: '🔎',
+    badge: 'Static Application Security Testing',
+    readingTime: '7 min read',
+    metaDescription: 'SAST as a service for automated static application security testing, secure code review, CI/CD gating, triage, and developer remediation.',
+    tagline: 'Find vulnerable source code early with an automated SAST platform that developers can actually use.',
+    whyNeeded: `Static application security testing is essential when software ships continuously, but unmanaged scanners create noisy findings and slow engineering teams. SAST as a service combines policy design, scanner integration, suppression governance, and actionable remediation guidance.`,
+    howImproved: `Integrate Semgrep, SonarQube, CodeQL, or equivalent engines into pull requests and CI/CD pipelines. Apply repository-aware rules, baseline existing debt, prioritize exploitable findings, and route fixes to developers with code snippets and ownership metadata.`,
+    importance: `Early detection lowers remediation cost because defects are corrected while context is fresh. A governed SAST pipeline also creates repeatable evidence for audits without blocking every commit with irrelevant warnings.`,
+    whyBlindmonk: `We design SAST around development workflow—not scanner dashboards. BlindMonk connects source control, CI/CD, ticketing, secrets controls, and policy exceptions so security findings become measurable engineering work.`,
+    keyTakeaways: ['Pull-request and CI/CD SAST automation', 'Custom rules and baseline management', 'Developer-friendly remediation guidance', 'Policy, exceptions, and audit evidence'],
+    techStackOrMethodology: ['Semgrep', 'CodeQL', 'SonarQube', 'GitHub Actions', 'GitLab CI', 'SARIF'],
+    sectorImpacts: [
+      { sectorId: 'information-communication', sectorTitle: 'Information & Communication', icon: '📡', impactSummary: 'Protects SaaS and platform code with repeatable checks.', exampleUseCases: ['Pull-request security gates', 'Monorepo policy scanning'] },
+      { sectorId: 'finance-insurance', sectorTitle: 'Finance & Insurance', icon: '💳', impactSummary: 'Supports secure-development evidence and risk controls.', exampleUseCases: ['Regulatory audit evidence', 'High-risk payment code review'] }
+    ],
+    faqs: [
+      { question: 'Does SAST replace manual code review?', answer: 'No. SAST automates repeatable checks and highlights suspicious patterns; security experts still review architecture, authorization, and complex business logic.' },
+      { question: 'Can SAST be introduced without blocking all releases?', answer: 'Yes. Start with a baseline, enforce only high-confidence critical rules, and progressively expand policies after measuring false-positive and remediation rates.' }
+    ]
+  },
+
+  'dast-automation': {
+    slug: 'dast-automation',
+    title: 'DAST as a Service & Automation',
+    category: 'Security Automation',
+    icon: '🌐',
+    badge: 'Dynamic Application Security Testing',
+    readingTime: '7 min read',
+    metaDescription: 'DAST as a service for automated runtime web and API security testing, authenticated scanning, CI/CD validation, and remediation.',
+    tagline: 'Test running applications and APIs with authenticated, automation-ready dynamic security scans.',
+    whyNeeded: `Applications can be secure in source and still fail at runtime because of authentication, routing, headers, sessions, and deployment configuration. DAST validates behavior from an attacker-like perspective against deployed environments.`,
+    howImproved: `Run OWASP ZAP, Burp automation, or equivalent DAST tools against staging environments with authenticated sessions, API specifications, and controlled test data. Integrate scans into release gates and verify fixes through repeatable regression tests.`,
+    importance: `DAST detects runtime weaknesses that static analysis cannot see. Automation makes testing repeatable across releases and helps teams prove that critical web and API controls remain effective.`,
+    whyBlindmonk: `We configure DAST around real application journeys, authentication, environment isolation, and false-positive validation. BlindMonk delivers scan evidence, prioritized defects, and retest workflows—not a raw scanner report.`,
+    keyTakeaways: ['Authenticated web and API scanning', 'Staging-safe CI/CD validation', 'OWASP-aligned test coverage', 'Regression retesting and evidence'],
+    techStackOrMethodology: ['OWASP ZAP', 'Burp Suite automation', 'OpenAPI', 'Playwright', 'CI/CD', 'OWASP ASVS'],
+    sectorImpacts: [
+      { sectorId: 'wholesale-retail-trade', sectorTitle: 'Wholesale & Retail Trade', icon: '🛍️', impactSummary: 'Validates storefront, account, and checkout runtime controls.', exampleUseCases: ['Authenticated checkout testing', 'API authorization regression'] },
+      { sectorId: 'health-care-social-assistance', sectorTitle: 'Health Care & Social Assistance', icon: '🏥', impactSummary: 'Checks patient portals and clinical integrations for runtime exposure.', exampleUseCases: ['Session-control testing', 'Patient-data API validation'] }
+    ],
+    faqs: [
+      { question: 'Can DAST test applications behind login?', answer: 'Yes. Authenticated DAST uses controlled credentials, session scripts, or browser automation to test protected routes and APIs.' },
+      { question: 'Should DAST run in production?', answer: 'Production scans should be limited, safe, and approved. Full automated DAST is normally performed in a production-like staging environment.' }
+    ]
+  },
+
+  'sca-automation': {
+    slug: 'sca-automation',
+    title: 'SCA as a Service & Automation',
+    category: 'Security Automation',
+    icon: '📦',
+    badge: 'Software Composition Analysis',
+    readingTime: '7 min read',
+    metaDescription: 'SCA as a service for open-source dependency scanning, vulnerability prioritization, license compliance, SBOM generation, and remediation automation.',
+    tagline: 'Manage open-source risk with continuous dependency scanning, SBOMs, and automated remediation.',
+    whyNeeded: `Modern applications depend on thousands of third-party packages. A vulnerable or legally restricted dependency can expose every release, while manual dependency review cannot keep pace with continuous delivery.`,
+    howImproved: `Use SCA tools to create software bills of materials, detect known vulnerabilities and license obligations, prioritize reachability and exploitability, and open dependency-update pull requests. Track exceptions and enforce policies in CI/CD.`,
+    importance: `SCA turns dependency risk into an owned engineering backlog. SBOMs improve incident response, and policy-driven updates reduce the chance that a single compromised package affects an entire portfolio.`,
+    whyBlindmonk: `We combine SCA, SBOM standards, package-manager expertise, and remediation automation. BlindMonk helps teams distinguish reachable risk from noisy advisory alerts and maintain a defensible dependency policy.`,
+    keyTakeaways: ['SBOM generation and inventory', 'Vulnerability and license policy', 'Reachability-aware prioritization', 'Automated dependency updates'],
+    techStackOrMethodology: ['CycloneDX', 'SPDX', 'OWASP Dependency-Check', 'Snyk', 'Grype', 'Renovate'],
+    sectorImpacts: [
+      { sectorId: 'manufacturing', sectorTitle: 'Manufacturing', icon: '🏭', impactSummary: 'Tracks embedded and application dependencies across device fleets.', exampleUseCases: ['Firmware SBOMs', 'Vendor component review'] },
+      { sectorId: 'professional-scientific-technical', sectorTitle: 'Professional & Technical Services', icon: '💼', impactSummary: 'Provides clients with transparent software supply-chain evidence.', exampleUseCases: ['Client security attestations', 'License compliance review'] }
+    ],
+    faqs: [
+      { question: 'What is an SBOM?', answer: 'A software bill of materials is a machine-readable inventory of components, versions, and relationships used to build software.' },
+      { question: 'Does SCA only scan known vulnerabilities?', answer: 'SCA primarily identifies known vulnerabilities and license obligations. It should be combined with secret scanning, SAST, DAST, provenance, and runtime controls.' }
+    ]
+  },
+
+  'aist-automation': {
+    slug: 'aist-automation',
+    title: 'AIST as a Service & AI Security Testing',
+    category: 'Security Automation',
+    icon: '🤖',
+    badge: 'AI Security Testing',
+    readingTime: '8 min read',
+    metaDescription: 'AIST as a service for automated AI security testing, prompt injection, data leakage, model abuse, guardrail validation, and LLM red teaming.',
+    tagline: 'Test AI applications for prompt injection, sensitive-data leakage, unsafe tool use, and model abuse.',
+    whyNeeded: `AI applications introduce risks that traditional application scanning does not cover: prompt injection, indirect instructions, data exfiltration, unsafe tool calls, and inconsistent guardrails. AIST provides repeatable adversarial evaluation for LLM-powered systems.`,
+    howImproved: `Build a test catalog of prompt attacks, jailbreak attempts, data extraction, tool abuse, and policy violations. Run automated red-team evaluations against model and application versions, require pass thresholds, and continuously monitor production behavior.`,
+    importance: `AI models are probabilistic and can change with prompts, retrieval content, and tool integrations. Automated testing creates a release baseline and helps teams detect regressions before an unsafe response reaches customers.`,
+    whyBlindmonk: `We test the complete AI application—not only the model. BlindMonk evaluates prompts, RAG retrieval, function calling, permissions, logging, and guardrails as one attack surface.`,
+    keyTakeaways: ['Prompt-injection and jailbreak test suite', 'RAG and tool-call abuse testing', 'Sensitive-data leakage checks', 'Model-version regression gates'],
+    techStackOrMethodology: ['OWASP LLM Top 10', 'MITRE ATLAS', 'Garak', 'Promptfoo', 'RAG evaluation', 'Red-team automation'],
+    sectorImpacts: [
+      { sectorId: 'finance-insurance', sectorTitle: 'Finance & Insurance', icon: '💳', impactSummary: 'Protects AI assistants that handle account and customer data.', exampleUseCases: ['Policy-adherence testing', 'Sensitive-data extraction tests'] },
+      { sectorId: 'health-care-social-assistance', sectorTitle: 'Health Care & Social Assistance', icon: '🏥', impactSummary: 'Tests clinical and patient-facing AI for unsafe recommendations.', exampleUseCases: ['Safety regression suite', 'RAG source-grounding checks'] }
+    ],
+    faqs: [
+      { question: 'Is AIST the same as LLM red teaming?', answer: 'AIST includes red teaming, but adds repeatable test suites, release thresholds, regression tracking, and production monitoring.' },
+      { question: 'Can AI security testing be fully automated?', answer: 'Many checks can be automated, but human review remains important for ambiguous safety, policy, and high-impact decisions.' }
+    ]
+  },
+
+  'system-admin-automation': {
+    slug: 'system-admin-automation',
+    title: 'System Admin Automation Scripts',
+    category: 'Infrastructure Automation',
+    icon: '⚙️',
+    badge: 'Operations Automation',
+    readingTime: '7 min read',
+    metaDescription: 'Custom system administration automation scripts for Linux and Windows, backups, patching, monitoring, incident response, reporting, and secure scheduled operations.',
+    tagline: 'Replace repetitive server administration with secure, observable, repeatable automation.',
+    whyNeeded: `Manual server tasks create inconsistency, outages, and audit gaps. System administration automation standardizes routine work across Linux, Windows, cloud, and on-premises infrastructure.`,
+    howImproved: `Build idempotent scripts and runbooks with PowerShell, Bash, Python, Ansible, and scheduled orchestration. Include preflight checks, dry runs, logging, rollback, secret handling, and alerting.`,
+    importance: `Automation reduces human error, accelerates incident response, and gives operations teams consistent evidence of what ran, when, and with which result.`,
+    whyBlindmonk: `We engineer scripts as production software: version controlled, tested, securely credentialed, observable, and documented for safe handoff.`,
+    keyTakeaways: ['Linux and Windows automation', 'Backup and patch automation', 'Secure credential and secret handling', 'Logging, alerts, rollback, and audit trails'],
+    techStackOrMethodology: ['PowerShell', 'Bash', 'Python', 'Ansible', 'Windows Task Scheduler', 'systemd', 'Cron'],
+    sectorImpacts: [
+      { sectorId: 'information-communication', sectorTitle: 'Information & Communication', icon: '📡', impactSummary: 'Standardizes fleet operations across distributed infrastructure.', exampleUseCases: ['Patch orchestration', 'Log collection'] },
+      { sectorId: 'management-administrative-support', sectorTitle: 'Management & Administrative Support', icon: '🏢', impactSummary: 'Automates routine administrative and reporting workflows.', exampleUseCases: ['Scheduled report generation', 'User lifecycle scripts'] }
+    ],
+    faqs: [
+      { question: 'What makes an admin script safe for production?', answer: 'A safe script is idempotent, has dry-run and preflight checks, handles secrets without exposing them, logs outcomes, and supports rollback.' },
+      { question: 'Can scripts run across Linux and Windows?', answer: 'Yes. We select Bash, PowerShell, Python, or Ansible based on target systems and centralize orchestration where appropriate.' }
+    ]
+  },
+
+  'custom-rag-fine-tuning-chatbots': {
+    slug: 'custom-rag-fine-tuning-chatbots',
+    title: 'Custom RAG, Fine-Tuning & AI Chatbot Automation',
+    category: 'AI Automation',
+    icon: '🧠',
+    badge: 'Custom AI Systems',
+    readingTime: '9 min read',
+    metaDescription: 'Custom RAG, LLM fine-tuning, AI chatbot automation, knowledge-grounded assistants, evaluation, security, and enterprise deployment.',
+    tagline: 'Build AI assistants grounded in your knowledge, workflows, and policies—not generic chat.',
+    whyNeeded: `Generic chatbots cannot reliably answer enterprise questions or execute private workflows. Custom RAG connects models to governed data, while fine-tuning is used only when a domain behavior or response style cannot be achieved through retrieval and prompting.`,
+    howImproved: `Design document ingestion, chunking, hybrid retrieval, reranking, access controls, citations, and evaluation. Add tool calling and workflow automation, then continuously test answer quality, hallucination, latency, and cost.`,
+    importance: `A grounded AI system improves support, knowledge access, and operational productivity while preserving permissions and auditability. Fine-tuning should be measured against a quality baseline rather than used as a default.`,
+    whyBlindmonk: `We choose the simplest architecture that meets the target outcome: prompt engineering, RAG, fine-tuning, or a hybrid. BlindMonk covers data preparation, evaluation, security, deployment, and ongoing optimization.`,
+    keyTakeaways: ['Custom RAG and hybrid retrieval', 'Fine-tuning when evidence supports it', 'Permission-aware knowledge access', 'Automated quality and safety evaluation'],
+    techStackOrMethodology: ['RAG', 'Vector databases', 'Embeddings', 'Reranking', 'LoRA / QLoRA', 'LLM evaluation', 'MCP / tool calling'],
+    sectorImpacts: [
+      { sectorId: 'professional-scientific-technical', sectorTitle: 'Professional & Technical Services', icon: '💼', impactSummary: 'Turns internal policies and expert knowledge into grounded assistants.', exampleUseCases: ['Legal knowledge assistant', 'Technical support copilot'] },
+      { sectorId: 'educational-services', sectorTitle: 'Educational Services', icon: '🎓', impactSummary: 'Provides curriculum-grounded learning and administrative support.', exampleUseCases: ['Course assistant', 'Student intake automation'] }
+    ],
+    faqs: [
+      { question: 'When should I use fine-tuning instead of RAG?', answer: 'Use RAG when answers depend on changing facts or documents. Consider fine-tuning for stable domain behavior, specialized formats, or tone when a measured baseline proves that retrieval and prompting are insufficient.' },
+      { question: 'How do you prevent a chatbot from exposing private data?', answer: 'We enforce document-level permissions, retrieval filters, tenant isolation, prompt safeguards, logging, and tests for unauthorized disclosure.' }
+    ]
+  },
+
+  'calling-agent-automation': {
+    slug: 'calling-agent-automation',
+    title: 'AI Calling Agent & Voice Automation',
+    category: 'AI Automation',
+    icon: '📞',
+    badge: 'Conversational Voice AI',
+    readingTime: '8 min read',
+    metaDescription: 'AI calling agent automation for inbound and outbound voice workflows, appointment booking, lead qualification, support, CRM updates, and compliant call routing.',
+    tagline: 'Automate phone conversations with voice agents that understand intent, take action, and hand off safely.',
+    whyNeeded: `Phone workflows remain critical for service, sales, and field operations, but they are expensive to scale and difficult to measure. AI calling agents can handle repeatable conversations while preserving escalation to human staff.`,
+    howImproved: `Create stateful voice workflows with speech recognition, natural language understanding, telephony, CRM/API actions, confirmation policies, and human escalation. Validate latency, call quality, consent, recording, and compliance before deployment.`,
+    importance: `Voice automation can improve response speed and availability while reducing repetitive agent workload. The system must remain transparent, auditable, and designed to transfer complex or sensitive conversations to a human.`,
+    whyBlindmonk: `We build voice agents as governed workflow systems. BlindMonk integrates telephony, CRM, scheduling, payment or identity workflows, monitoring, and escalation without hiding limitations from callers.`,
+    keyTakeaways: ['Inbound and outbound call automation', 'Appointment and lead qualification workflows', 'CRM and scheduling integrations', 'Consent, recording, escalation, and monitoring'],
+    techStackOrMethodology: ['Telephony APIs', 'Speech-to-text', 'Text-to-speech', 'LLM orchestration', 'CRM APIs', 'Webhooks'],
+    sectorImpacts: [
+      { sectorId: 'accommodation-food-services', sectorTitle: 'Accommodation & Food Services', icon: '🍽️', impactSummary: 'Automates reservation and high-volume customer calls.', exampleUseCases: ['Reservation confirmation', 'Opening-hours questions'] },
+      { sectorId: 'health-care-social-assistance', sectorTitle: 'Health Care & Social Assistance', icon: '🏥', impactSummary: 'Supports appointment and intake workflows with safe escalation.', exampleUseCases: ['Appointment reminders', 'Pre-screening intake'] }
+    ],
+    faqs: [
+      { question: 'Should an AI calling agent disclose that it is automated?', answer: 'Yes. Disclosure and consent requirements vary by jurisdiction and use case; the agent should follow applicable law and clearly identify automation.' },
+      { question: 'Can a voice agent transfer calls to a person?', answer: 'Yes. Escalation rules should detect confusion, negative sentiment, sensitive requests, and unsupported tasks, then transfer with conversation context.' }
+    ]
+  },
+
+  'osint-api-automation': {
+    slug: 'osint-api-automation',
+    title: 'OSINT Tools, Automation & API as a Service',
+    category: 'OSINT Automation',
+    icon: '🛰️',
+    badge: 'OSINT & Custom APIs',
+    readingTime: '9 min read',
+    metaDescription: 'OSINT tools and automation as a service, custom OSINT APIs, investigation workflows, threat intelligence, enrichment, and API delivery for custom tools.',
+    tagline: 'Turn public-source investigation and custom tools into secure, reusable APIs and automated workflows.',
+    whyNeeded: `Investigations often involve repetitive searches across public sources, exports, enrichment, deduplication, and report writing. Automation improves speed and consistency, while API delivery lets other teams reuse approved tools without exposing implementation details.`,
+    howImproved: `Build authorized OSINT collectors, normalize results, enrich identities or domains, deduplicate evidence, and produce audit-ready reports. Expose selected capabilities through authenticated APIs with rate limits, data retention rules, and usage logs.`,
+    importance: `Automation reduces manual investigation cost and improves repeatability. APIs turn internal tools into reusable services that can support fraud, brand protection, due diligence, incident response, and threat intelligence.`,
+    whyBlindmonk: `We build OSINT and custom-tool APIs with explicit authorization boundaries, source provenance, privacy controls, rate limiting, and audit logs. We can also expose tools from the Minimi utility catalog as managed API services when suitable.`,
+    keyTakeaways: ['Authorized OSINT collection and enrichment', 'Custom tool API delivery', 'Rate limits, authentication, and audit logs', 'Minimi utility tools available as managed APIs'],
+    techStackOrMethodology: ['OSINT', 'Threat intelligence', 'REST / GraphQL APIs', 'Queues', 'ETL', 'Evidence provenance', 'Rate limiting'],
+    sectorImpacts: [
+      { sectorId: 'finance-insurance', sectorTitle: 'Finance & Insurance', icon: '💳', impactSummary: 'Supports fraud investigation and due-diligence workflows.', exampleUseCases: ['Risk enrichment', 'Fraud evidence collection'] },
+      { sectorId: 'professional-scientific-technical', sectorTitle: 'Professional & Technical Services', icon: '💼', impactSummary: 'Provides reusable intelligence APIs for internal teams and clients.', exampleUseCases: ['Vendor due diligence', 'Brand threat monitoring'] }
+    ],
+    caseStudy: {
+      title: 'Airtel automated fraud defense: public cost-impact evidence',
+      metric: '68.7% lower financial-loss value',
+      summary: 'Airtel’s public case study reports that MHA-I4C data showed a 68.7% decrease in the value of financial losses and a 14.3% decrease in cybercrime incidents on its network. The public release describes automated AI/network-layer fraud detection; it does not disclose Airtel’s exact internal OSINT stack or operational cost savings.',
+      sourceUrl: 'https://www.airtel.in/home/airtel-s-fight-against-fraud-reduces-financial-losses-for-its-customers-by-nearly-70',
+      sourceLabel: 'Read Airtel’s public case study'
+    },
+    sourceLinks: [
+      { label: 'Minimi — 100+ Free Online Developer, PDF, Image & Utility Tools', url: 'https://minime.blindmonk.in/' },
+      { label: 'Airtel public fraud-defense release', url: 'https://www.airtel.in/home/airtel-s-fight-against-fraud-reduces-financial-losses-for-its-customers-by-nearly-70' }
+    ],
+    faqs: [
+      { question: 'Can BlindMonk provide API access to OSINT tools?', answer: 'Yes. We can expose approved OSINT or custom tools through authenticated REST APIs with usage quotas, logging, retention controls, and customer-specific policies.' },
+      { question: 'Can tools from Minimi be offered as APIs?', answer: 'Yes. Suitable developer, PDF, image, and utility tools from Minimi can be packaged as managed APIs, subject to the tool’s permissions and operational requirements.' },
+      { question: 'Does the Airtel case prove OSINT-only savings?', answer: 'No. Airtel’s public release demonstrates the impact of automated network-layer fraud defense. The exact internal OSINT tooling and operational cost reduction are not publicly disclosed.' }
+    ]
+  },
+
   'performance-marketing-ads': {
     slug: 'performance-marketing-ads',
     title: 'Performance Marketing & Paid Ad Campaigns',

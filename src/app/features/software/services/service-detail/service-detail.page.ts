@@ -203,6 +203,33 @@ import { SECTORS_DATA } from '../../../../core/data/sectors-data';
                   </p>
                 </div>
               }
+
+              @if (article()!.caseStudy; as caseStudy) {
+                <section class="mb-16 rounded-3xl border border-amber-300 bg-amber-50 p-8 md:p-10">
+                  <span class="text-xs font-semibold uppercase tracking-wider text-amber-800">Verified Public Case Study</span>
+                  <h2 class="font-display text-2xl md:text-3xl font-bold text-primary mt-3 mb-4">
+                    {{ caseStudy.title }}
+                  </h2>
+                  <div class="text-4xl md:text-5xl font-extrabold text-amber-600 mb-4">{{ caseStudy.metric }}</div>
+                  <p class="text-slate-700 text-base leading-relaxed">{{ caseStudy.summary }}</p>
+                  <a [href]="caseStudy.sourceUrl" target="_blank" rel="noopener noreferrer" class="inline-block mt-5 text-sm font-semibold text-amber-700 hover:text-amber-800 underline underline-offset-4">
+                    {{ caseStudy.sourceLabel }} →
+                  </a>
+                </section>
+              }
+
+              @if (article()!.sourceLinks && article()!.sourceLinks!.length > 0) {
+                <section class="mb-16">
+                  <h2 class="font-display text-xl font-bold text-primary mb-4">Related Public Resources</h2>
+                  <div class="flex flex-wrap gap-3">
+                    @for (source of article()!.sourceLinks!; track source.url) {
+                      <a [href]="source.url" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full border border-border bg-white text-sm font-semibold text-slate-700 hover:border-amber-400 hover:text-amber-700 transition">
+                        {{ source.label }} →
+                      </a>
+                    }
+                  </div>
+                </section>
+              }
             </div>
           </section>
         }
@@ -268,7 +295,37 @@ export class ServiceDetailPage implements OnInit {
         this.seo.updateMetaTags({
           title: art.title,
           description: art.metaDescription,
-          keywords: `${art.title}, ${art.category}, blindmonk engineering, enterprise software`
+          keywords: `${art.title}, ${art.category}, blindmonk engineering, enterprise software`,
+          canonicalUrl: `/software/services/${art.slug}`,
+          ogType: 'article',
+          structuredData: {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'Service',
+                name: art.title,
+                description: art.metaDescription,
+                url: `https://blindmonk.in/software/services/${art.slug}`,
+                provider: {
+                  '@type': 'Organization',
+                  '@id': 'https://blindmonk.in/#organization'
+                },
+                areaServed: 'Worldwide',
+                serviceType: art.category
+              },
+              {
+                '@type': 'FAQPage',
+                mainEntity: art.faqs.map(faq => ({
+                  '@type': 'Question',
+                  name: faq.question,
+                  acceptedAnswer: {
+                    '@type': 'Answer',
+                    text: faq.answer
+                  }
+                }))
+              }
+            ]
+          }
         });
       }
     });

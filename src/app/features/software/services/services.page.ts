@@ -332,9 +332,9 @@ export class ServicesPage implements OnInit {
 
   ngOnInit(): void {
     this.seo.updateMetaTags({
-      title: 'AI, Web Development, Automation & Cybersecurity Services',
-      description: 'Custom AI development and workflow automation, web and mobile software, SaaS, cloud, security automation, penetration testing, and cybersecurity training.',
-      keywords: 'AI development services, AI workflow automation, web development services, mobile app development, SaaS development, cloud hosting, CI/CD pipelines, security automation, penetration testing, ethical hacking training, software development team, API development, Angular, React, Node.js, OSINT, BlindMonk',
+      title: 'AI, Security, OSINT & Automation Services',
+      description: 'Custom AI development, RAG, fine-tuning, chatbots, calling agents, SAST, DAST, SCA, AIST, system administration automation, OSINT tools, and custom API services.',
+      keywords: 'AI development services, RAG, fine-tuning, chatbot automation, AI calling agent, SAST as a service, DAST automation, SCA automation, AIST, system admin automation scripts, OSINT API, custom tools API, Minimi tools API, security automation, BlindMonk',
       canonicalUrl: '/software/services',
       ogType: 'website'
     });
@@ -473,6 +473,32 @@ export class ServicesPage implements OnInit {
         { name: 'Cybersecurity & Ethical Hacking', slug: 'cybersecurity-training' },
         { name: 'Ethical Hacking Workshops', slug: 'ethical-hacking-workshops' },
         { name: 'Security Audits & Penetration Testing', slug: 'security-audits-pentesting' },
+      ],
+    },
+    {
+      title: 'Security Automation',
+      icon: '🔐',
+      services: [
+        { name: 'SAST as a Service & Automation', slug: 'sast-automation' },
+        { name: 'DAST as a Service & Automation', slug: 'dast-automation' },
+        { name: 'SCA as a Service & Automation', slug: 'sca-automation' },
+        { name: 'AIST as a Service & AI Security Testing', slug: 'aist-automation' },
+      ],
+    },
+    {
+      title: 'AI & Operations Automation',
+      icon: '🤖',
+      services: [
+        { name: 'System Admin Automation Scripts', slug: 'system-admin-automation' },
+        { name: 'Custom RAG, Fine-Tuning & Chatbots', slug: 'custom-rag-fine-tuning-chatbots' },
+        { name: 'AI Calling Agent & Voice Automation', slug: 'calling-agent-automation' },
+      ],
+    },
+    {
+      title: 'OSINT & Custom Tool APIs',
+      icon: '🛰️',
+      services: [
+        { name: 'OSINT Tools, Automation & API as a Service', slug: 'osint-api-automation' },
       ],
     },
     {

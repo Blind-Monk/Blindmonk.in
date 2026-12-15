@@ -40,4 +40,15 @@ export interface ServiceArticle {
     question: string;
     answer: string;
   }[];
+  caseStudy?: {
+    title: string;
+    metric: string;
+    summary: string;
+    sourceUrl: string;
+    sourceLabel: string;
+  };
+  sourceLinks?: {
+    label: string;
+    url: string;
+  }[];
 }
