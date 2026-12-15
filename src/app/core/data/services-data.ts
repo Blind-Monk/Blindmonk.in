@@ -749,6 +749,59 @@ export const SERVICES_ARTICLES: Record<string, ServiceArticle> = {
     ]
   },
 
+  'tech-stack-quote-consultation': {
+    slug: 'tech-stack-quote-consultation',
+    title: 'Technology Stack & Software Quote Consultation',
+    category: 'Consulting',
+    icon: '🧭',
+    badge: 'Expert Selection Guidance',
+    readingTime: '7 min read',
+    metaDescription: 'Independent technology stack consultation to compare software proposals, developer quotes, architecture options, timelines, risks, and long-term costs.',
+    tagline: 'Get expert help choosing the right software stack and the right developer proposal—before you commit.',
+    whyNeeded: `When several developers or agencies propose different technologies, timelines, and bills, it can be difficult to know which quote is realistic and which stack fits your business. A polished proposal does not always mean the architecture, maintenance cost, or delivery plan is sound.`,
+    howImproved: `BlindMonk reviews your requirements, existing systems, target users, budget, security needs, and growth plans. We compare each proposal by technology fit, implementation complexity, team availability, vendor lock-in, scalability, support, timeline, and total cost of ownership—then provide a clear recommendation.`,
+    importance: `Choosing the wrong stack or an unrealistic software bill can create expensive rework, missed deadlines, and long-term technical debt. An independent consultation helps you compare quotes objectively and select a solution that is practical for your team and your business.`,
+    whyBlindmonk: `We provide unbiased, engineering-focused guidance rather than pushing one preferred framework or vendor. BlindMonk explains the trade-offs in plain language, identifies hidden risks in proposals, and helps you ask developers the right questions before signing.`,
+    keyTakeaways: [
+      'Side-by-side comparison of multiple software proposals and quotes',
+      'Technology stack fit for your product, team, budget, and growth',
+      'Timeline, staffing, and delivery-plan realism checks',
+      'Hidden cost, security, scalability, and vendor-lock-in analysis',
+      'Clear recommendation and questions to ask each developer'
+    ],
+    techStackOrMethodology: ['Requirements Analysis', 'Proposal Comparison', 'Total Cost of Ownership', 'Architecture Trade-offs', 'Risk Scoring'],
+    sectorImpacts: [
+      {
+        sectorId: 'professional-scientific-technical',
+        sectorTitle: 'Professional & Technical Services',
+        icon: '💼',
+        impactSummary: 'Helps founders and teams evaluate competing software proposals without relying on sales claims.',
+        exampleUseCases: ['Agency proposal comparison', 'SaaS stack selection', 'Custom software budget review']
+      },
+      {
+        sectorId: 'information-communication',
+        sectorTitle: 'Information & Communication',
+        icon: '📡',
+        impactSummary: 'Compares platform, mobile, cloud, and API options for digital products with changing scale requirements.',
+        exampleUseCases: ['Mobile versus cross-platform decision', 'Cloud architecture comparison', 'API platform selection']
+      }
+    ],
+    faqs: [
+      {
+        question: 'Can BlindMonk compare proposals from different developers?',
+        answer: 'Yes. We compare scope, architecture, technology, timeline, staffing, assumptions, exclusions, maintenance, security, and total cost so you can understand which proposal best fits your requirements.'
+      },
+      {
+        question: 'What information should I share for a stack consultation?',
+        answer: 'Share your business requirements, target users, expected scale, budget, deadline, existing systems, and all developer proposals or quotes. We can also help identify missing scope and questions.'
+      },
+      {
+        question: 'Will you recommend a specific framework or vendor?',
+        answer: 'We recommend the stack and delivery approach that best fits your requirements. The recommendation is based on engineering trade-offs, team capability, maintainability, cost, and risk—not a preferred vendor.'
+      }
+    ]
+  },
+
   'sast-automation': {
     slug: 'sast-automation',
     title: 'SAST as a Service & Automation',

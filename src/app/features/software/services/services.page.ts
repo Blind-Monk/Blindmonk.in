@@ -333,8 +333,8 @@ export class ServicesPage implements OnInit {
   ngOnInit(): void {
     this.seo.updateMetaTags({
       title: 'AI, Security, OSINT & Automation Services',
-      description: 'Custom AI development, RAG, fine-tuning, chatbots, calling agents, SAST, DAST, SCA, AIST, system administration automation, OSINT tools, custom APIs, and hiring services.',
-      keywords: 'AI development services, RAG, fine-tuning, chatbot automation, AI calling agent, SAST as a service, DAST automation, SCA automation, AIST, system admin automation scripts, OSINT API, custom tools API, hiring services, private job listing, custom interviews, candidate screening, BlindMonk',
+      description: 'Custom AI development, RAG, fine-tuning, chatbots, calling agents, SAST, DAST, SCA, AIST, system administration automation, OSINT tools, custom APIs, hiring, and independent technology stack consultation.',
+      keywords: 'AI development services, RAG, fine-tuning, chatbot automation, AI calling agent, SAST as a service, DAST automation, SCA automation, AIST, system admin automation scripts, OSINT API, custom tools API, hiring services, private job listing, custom interviews, technology stack consultation, software quote comparison, developer proposal review, BlindMonk',
       canonicalUrl: '/software/services',
       ogType: 'website'
     });
@@ -508,6 +508,7 @@ export class ServicesPage implements OnInit {
         { name: 'Architecture & Scaling Reviews', slug: 'architecture-reviews' },
         { name: 'Product & GTM Strategy', slug: 'product-strategy' },
         { name: 'Technical Due Diligence', slug: 'technical-due-diligence' },
+        { name: 'Technology Stack & Software Quote Consultation', slug: 'tech-stack-quote-consultation' },
         { name: 'Conversion Rate Optimization (CRO)', slug: 'product-strategy' },
       ],
     },

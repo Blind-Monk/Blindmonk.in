@@ -38,6 +38,7 @@ export const SERVICE_OFFERS: ServiceOffer[] = [
   { name: 'Architecture & Scaling Reviews', slug: 'architecture-reviews' },
   { name: 'Product & GTM Strategy', slug: 'product-strategy' },
   { name: 'Technical Due Diligence', slug: 'technical-due-diligence' },
+  { name: 'Technology Stack & Software Quote Consultation', slug: 'tech-stack-quote-consultation' },
   { name: 'SAST as a Service', slug: 'sast-automation' },
   { name: 'DAST as a Service', slug: 'dast-automation' },
   { name: 'SCA as a Service', slug: 'sca-automation' },

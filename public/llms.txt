@@ -55,12 +55,19 @@ Use the public pages below as the source of truth. The same content is available
 - [Architecture and scaling reviews](https://blindmonk.in/software/services/architecture-reviews): Architecture, scalability, reliability, and cost reviews.
 - [Product and GTM strategy](https://blindmonk.in/software/services/product-strategy): Product positioning, launch, and go-to-market strategy.
 - [Technical due diligence](https://blindmonk.in/software/services/technical-due-diligence): Software, security, OSS, infrastructure, and IP diligence.
+- [Technology stack and software quote consultation](https://blindmonk.in/software/services/tech-stack-quote-consultation): Independent comparison of developer proposals, software bills, technology stacks, timelines, risks, and long-term costs.
 - [Performance marketing and paid campaigns](https://blindmonk.in/software/services/performance-marketing-ads): Multi-platform advertising, attribution, and conversion optimization.
 
 ## Search and crawl resources
 
 - [XML sitemap](https://blindmonk.in/sitemap.xml): Canonical public page URLs.
 - [Robots policy](https://blindmonk.in/robots.txt): Crawler access rules.
+
+## Campaign pages
+
+- BlindMonk has 120 dedicated image and video campaign pages under `https://blindmonk.in/ads/<slug>`.
+- Every image and video campaign page includes its campaign title, media, description, and links to relevant products, services, and contact options.
+- The XML sitemap lists every campaign page for search and AI retrieval.
 
 ## External tools and public evidence
 

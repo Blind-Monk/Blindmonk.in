@@ -51,5 +51,10 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./features/contact/contact.page').then(m => m.ContactPage)
   },
+  {
+    path: 'ads/:slug',
+    loadComponent: () =>
+      import('./features/ads/ad-detail.page').then(m => m.AdDetailPage)
+  },
   { path: '**', redirectTo: '' },
 ];
